@@ -1,0 +1,20 @@
+﻿C:\Program Files (x86)\Microsoft Visual Studio\2019\Community\MSBuild\Microsoft\VC\v160\Microsoft.CppBuild.targets(513,5): warning MSB8028: The intermediate directory (Debug\) contains files shared from another project (GLSLExperiment.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+cl : command line warning D9035: option 'Gm' has been deprecated and will be removed in a future release
+  Robot_Arm.cpp
+D:\BaiTHso5_1_project_RobotArmWithoutStack\BaiTHso5_1_project_RobotArmWithoutStack\GLSLExperiment\Robot_Arm.cpp(167,47): warning C4244: 'argument': conversion from 'double' to 'GLfloat', possible loss of data
+D:\BaiTHso5_1_project_RobotArmWithoutStack\BaiTHso5_1_project_RobotArmWithoutStack\GLSLExperiment\Robot_Arm.cpp(167,12): warning C4244: 'argument': conversion from 'double' to 'GLfloat', possible loss of data
+D:\BaiTHso5_1_project_RobotArmWithoutStack\BaiTHso5_1_project_RobotArmWithoutStack\GLSLExperiment\Robot_Arm.cpp(168,45): warning C4244: 'argument': conversion from 'double' to 'GLfloat', possible loss of data
+D:\BaiTHso5_1_project_RobotArmWithoutStack\BaiTHso5_1_project_RobotArmWithoutStack\GLSLExperiment\Robot_Arm.cpp(168,11): warning C4244: 'argument': conversion from 'double' to 'GLfloat', possible loss of data
+D:\BaiTHso5_1_project_RobotArmWithoutStack\BaiTHso5_1_project_RobotArmWithoutStack\GLSLExperiment\Robot_Arm.cpp(169,67): warning C4244: 'argument': conversion from 'double' to 'GLfloat', possible loss of data
+D:\BaiTHso5_1_project_RobotArmWithoutStack\BaiTHso5_1_project_RobotArmWithoutStack\GLSLExperiment\Robot_Arm.cpp(169,40): warning C4244: 'argument': conversion from 'double' to 'GLfloat', possible loss of data
+D:\BaiTHso5_1_project_RobotArmWithoutStack\BaiTHso5_1_project_RobotArmWithoutStack\GLSLExperiment\Robot_Arm.cpp(170,66): warning C4244: 'argument': conversion from 'double' to 'GLfloat', possible loss of data
+D:\BaiTHso5_1_project_RobotArmWithoutStack\BaiTHso5_1_project_RobotArmWithoutStack\GLSLExperiment\Robot_Arm.cpp(170,40): warning C4244: 'argument': conversion from 'double' to 'GLfloat', possible loss of data
+D:\BaiTHso5_1_project_RobotArmWithoutStack\BaiTHso5_1_project_RobotArmWithoutStack\GLSLExperiment\Robot_Arm.cpp(179,102): warning C4244: 'argument': conversion from 'double' to 'const GLfloat', possible loss of data
+D:\BaiTHso5_1_project_RobotArmWithoutStack\BaiTHso5_1_project_RobotArmWithoutStack\GLSLExperiment\Robot_Arm.cpp(179,37): warning C4244: 'argument': conversion from 'double' to 'const GLfloat', possible loss of data
+D:\BaiTHso5_1_project_RobotArmWithoutStack\BaiTHso5_1_project_RobotArmWithoutStack\GLSLExperiment\Robot_Arm.cpp(180,45): warning C4244: 'argument': conversion from 'double' to 'const GLfloat', possible loss of data
+D:\BaiTHso5_1_project_RobotArmWithoutStack\BaiTHso5_1_project_RobotArmWithoutStack\GLSLExperiment\Robot_Arm.cpp(180,24): warning C4244: 'argument': conversion from 'double' to 'const GLfloat', possible loss of data
+D:\BaiTHso5_1_project_RobotArmWithoutStack\BaiTHso5_1_project_RobotArmWithoutStack\GLSLExperiment\Robot_Arm.cpp(181,82): warning C4244: 'argument': conversion from 'double' to 'GLfloat', possible loss of data
+D:\BaiTHso5_1_project_RobotArmWithoutStack\BaiTHso5_1_project_RobotArmWithoutStack\GLSLExperiment\Robot_Arm.cpp(181,17): warning C4244: 'argument': conversion from 'double' to 'GLfloat', possible loss of data
+D:\BaiTHso5_1_project_RobotArmWithoutStack\BaiTHso5_1_project_RobotArmWithoutStack\GLSLExperiment\Robot_Arm.cpp(245,29): warning C4244: '+=': conversion from 'double' to 'GLfloat', possible loss of data
+D:\BaiTHso5_1_project_RobotArmWithoutStack\BaiTHso5_1_project_RobotArmWithoutStack\GLSLExperiment\Robot_Arm.cpp(250,29): warning C4244: '-=': conversion from 'double' to 'GLfloat', possible loss of data
+  GLSLExperiment.vcxproj -> D:\BaiTHso5_1_project_RobotArmWithoutStack\BaiTHso5_1_project_RobotArmWithoutStack\Debug\GLSLExperiment_RobotArm.exe
